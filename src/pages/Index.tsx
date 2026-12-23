@@ -123,11 +123,11 @@ const Index = () => {
           <div className="about-content">
             <div className="about-text">
               <p className="about-paragraph">
-                I’m Mahadevan B, a Data Science graduate with a strong foundation in Statistics and a passion for solving real-world problems through data-driven solutions. 
-                With a B.Sc. in Statistics and an M.Sc. in Data Science, I specialize in data analysis, machine learning, deep learning, and data visualization using tools like Python, SQL, Power BI, TensorFlow, and Scikit-learn.
+                Hi, I’m Mahadevan B, and my journey into the world of data science started with a simple curiosity — how can raw numbers tell powerful stories and drive real-world decisions? That curiosity led me to pursue a B.Sc. in Statistics and an M.Sc. in Data Science, grounding me in both theory and application. 
+                I specialize in data analysis, machine learning, deep learning, and data visualization using tools like Python, SQL, Power BI, TensorFlow, and Scikit-learn.
               </p>
               <p className="about-paragraph">
-                I’ve applied my skills to several impactful projects, including building an end-to-end AI-powered waste classification system using CNNs, TensorFlow, and Django—achieving over 80% test accuracy and deploying it as a web app with real-time predictions and disposal suggestions. 
+                I’ve applied my skills to several impactful projects, including building an end-to-end AI-powered waste classification system using CNNs, TensorFlow, and Django—achieving over 84% test accuracy and deploying it as a web app with real-time predictions and disposal suggestions. 
                 In another project, I developed a data-driven IPL 2024 player recommendation system by scraping and analyzing over 17,000 deliveries from ESPNcricinfo data, using Power BI to create interactive dashboards for optimal team selection. 
                 I also worked on a booking prediction model for British Airways, handling class imbalance with SMOTETomek and training XGBoost and Random Forest models to identify customers most likely to complete bookings.
               </p>
@@ -224,51 +224,53 @@ const Index = () => {
           <div className="timeline">
 
             <div className="timeline-item">
-              <div className="timeline-date">Jul 2025 - Present</div>
+              <div className="timeline-date">Nov 2024 - Present</div>
               <div className="timeline-content">
-                <h3 className="timeline-title">Data Science and Machine Learning</h3>
-                <h4 className="timeline-company">Gilbert Research Center</h4>
+                <h3 className="timeline-title"> Data Analyst Intern</h3>
+                <h4 className="timeline-company">Lets Unbound</h4>
                 <p className="timeline-description">
-                  Collaborated with senior scientists at Gilbert Research Center to tackle complex data science and machine learning assignments.  
-                  Participated in weekly mentorship sessions, enhancing my practical skills and industry knowledge.  
-                  Successfully completed 8+ assignments, contributing to innovative projects in the medical field.
+                  As a Data Analyst at Lets Unbound, I automated multi-channel outreach—including calls, messages, and Gmail—using n8n and Twilio, reducing manual effort by 30% and enhancing engagement. I optimized the segmentation and targeting of over 10,000 leads through Sales Navigator and Apollo.io, improving campaign precision.
+                  Additionally, I standardized and prepared more than 50,000 records using Excel and Python (pandas), ensuring high-integrity datasets for analytics and outreach.
+                  I also consolidated and structured data from 500+ university summer programs and various prospect sources to create actionable datasets that supported recruitment efforts.
                 </p>
               </div>
             </div>
 
+
             <div className="timeline-item">
-              <div className="timeline-date">Jun 2024 - Present</div>
+              <div className="timeline-date">Jul 2025 - Oct 2025</div>
+              <div className="timeline-content">
+                <h3 className="timeline-title">Data Science and Machine Learning Intern</h3>
+                <h4 className="timeline-company">Gilbert Research Center</h4>
+                <p className="timeline-description">
+                  Completed a 3-month internship focused on Data Science and Machine Learning, covering topics from mathematical foundations to neural networks.
+                  Gained hands-on experience through weekly assignments, case studies, and programming exercises that strengthened my understanding of data analysis, predictive modeling, and practical ML implementation, particularly in the Clinical Diagnostics domain.
+                </p>
+              </div>
+            </div>
+
+
+            <div className="timeline-item">
+              <div className="timeline-date">Jun 2025 - Jul 2025</div>
               <div className="timeline-content">
                 <h3 className="timeline-title">Data Science Intern</h3>
                 <h4 className="timeline-company">Cognifyz Technologies</h4>
                 <p className="timeline-description">
-                  Working as a Data Science Intern at Cognifyz Technologies, contributing to task-based projects in Python and machine learning.
-                  Sharing project work on LinkedIn and building portfolio through original, hands-on assignments under remote mentorship.
-                </p>
-              </div>
-            </div>
-
-            <div className="timeline-item">
-              <div className="timeline-date">Nov 2024 - Present</div>
-              <div className="timeline-content">
-                <h3 className="timeline-title"> Data Analyst Intern</h3>
-                <h4 className="timeline-company">LETS UNBOUND (ONLINE EDUCATION PLATFORM)</h4>
-                <p className="timeline-description">
-                  During my internship, I automated data pipelines by scraping over 5,000 LinkedIn profiles using Apollo.io and Sales Navigator, significantly reducing lead generation time by 35%. 
-                  I handled data cleansing for more than 10,000 records using Excel and Python, which improved the accuracy of university program datasets by 20%. 
-                  Additionally, I developed scalable Python scripts to extract over 50,000 data points, cutting down manual work by 30% and streamlining data processing tasks.
+                  As a Data Science Intern at Cognifyz Technologies, I worked on a Restaurant Rating Analysis & Prediction project where I cleaned and preprocessed a real-world dataset of 9,551 records, achieving complete resolution of missing data to ensure accurate analysis and model training.
+                  I built and evaluated machine learning models—including Linear Regression, Decision Tree, and Random Forest for restaurant rating prediction.
+                  Additionally, I conducted geospatial and statistical analyses across 100+ cities and 80+ cuisines using tools such as Folium, Seaborn, and Plotly, uncovering key customer behavior patterns and identifying top cuisine-location trends. This experience strengthened my skills in data science, predictive modeling, Python, and data visualization.
                 </p>
               </div>
             </div>
             
             <div className="timeline-item">
-              <div className="timeline-date">Nov 2023 - May 2025</div>
+              <div className="timeline-date">Feb 2024 - May 2025</div>
               <div className="timeline-content">
                 <h3 className="timeline-title">Math Intern (Maths Content Associate)</h3>
                 <h4 className="timeline-company">LETS UNBOUND</h4>
                 <p className="timeline-description">
-                  As a Math Content Associate at Lets Unbound, I developed over 100 A-level mathematics presentations using Canva, which have been adopted by more than 500 students worldwide. 
-                  I also designed mock assessments for competitive exams like Math Kangaroo and SCAT, contributing to a 25% improvement in student performance through well-structured practice and evaluation tools.
+                  Curriculum Development: Designed and developed 100+ A-level math presentations using Canva, including practice questions, quizzes, and detailed solutions. Also contributed to GCSE Mathematics and IBDP AAHL Math content, benefiting over 500 students globally.
+                  Assessment Innovation: Created 100+ full-length mock tests with solutions for competitive exams such as 11+, Math Kangaroo, and SCAT, contributing to a 25% improvement in student performance.
                 </p>
               </div>
             </div>
@@ -811,7 +813,33 @@ const Index = () => {
   <div className="container">
     <h2 className="section-title">Certifications</h2>
     <div className="certificates-grid">
+      
 
+      <div className="certificate-card">
+        <h4 className="certificate-title">Machine Learning Specialization</h4>
+        <p className="certificate-org">DeepLearning.AI</p>
+        <p className="certificate-date">Sep 2025</p>
+        <a
+          href="https://www.coursera.org/account/accomplishments/specialization/NT62GOSDBZEF"
+          target="_blank"
+          className="view-certificate"
+        >
+          View Certificate
+        </a>
+      </div>
+
+      <div className="certificate-card">
+        <h4 className="certificate-title">Advanced Guide to ChatGPT, Embeddings, and Other Large Language Models (LLMs)</h4>
+        <p className="certificate-org">LinkedIn</p>
+        <p className="certificate-date">Jul 2025</p>
+        <a
+          href="https://www.linkedin.com/learning/certificates/a05c5ef0b2cbe51d5173f366d18c86790b4808f4af6438faa5642e8c458c8d88"
+          target="_blank"
+          className="view-certificate"
+        >
+          View Certificate
+        </a>
+      </div>
 
       <div className="certificate-card">
         <h4 className="certificate-title">British Airways - Data Science Job Simulation</h4>
@@ -825,13 +853,13 @@ const Index = () => {
           View Certificate
         </a>
       </div>
-
+      
       <div className="certificate-card">
-        <h4 className="certificate-title">Supervised Machine Learning: Regression and Classification</h4>
-        <p className="certificate-org">Stanford University</p>
+        <h4 className="certificate-title">NLP with Python for Machine Learning Essential Training</h4>
+        <p className="certificate-org">Linkedin</p>
         <p className="certificate-date">Jun 2025</p>
         <a
-          href="https://coursera.org/verify/7RPEQOESYVYV"
+          href="https://www.linkedin.com/learning/certificates/0bbcb627aa8f27ec53c30451fba62c76dea4dce78771c39ed6233550b83f54f7?trk=share_certificate"
           target="_blank"
           className="view-certificate"
         >
@@ -841,7 +869,7 @@ const Index = () => {
 
       <div className="certificate-card">
         <h4 className="certificate-title">Data Analysis with Python and Pandas</h4>
-        <p className="certificate-org">Linkedin Learning</p>
+        <p className="certificate-org">Linkedin</p>
         <p className="certificate-date">Jun 2025</p>
         <a
           href="https://www.linkedin.com/learning/certificates/2820b58fe57ea99be9256230879e77719a5f2fa43d6c3bea12569810c14e17f2"
@@ -854,7 +882,7 @@ const Index = () => {
 
       <div className="certificate-card">
         <h4 className="certificate-title">NumPy Essential Training: Foundations of NumPy</h4>
-        <p className="certificate-org">Linkedin Learning</p>
+        <p className="certificate-org">Linkedin</p>
         <p className="certificate-date">Jun 2025</p>
         <a
           href="https://www.linkedin.com/learning/certificates/5181e9ff19d7a2eaad1373a14b110ec1a32176f408ec684e13207f0ff8dd521a"
@@ -976,7 +1004,7 @@ const Index = () => {
                 </div>
                 <div className="contact-item">
                   <span className="contact-icon">📍</span>
-                  <span>Chennai, Tamil Nadu</span>
+                  <span>Virudhunagar, Tamil Nadu</span>
                 </div>
               </div>
             </div>
