@@ -115,3 +115,19 @@ Nothing to commit – the PDF is git-ignored. (Back up the new PDF.)
 
 > Remember: `git push` and `firebase deploy` are **separate** steps. Pushing does
 > not update the live site, and deploying does not save code to GitHub.
+
+---
+
+## Troubleshooting
+
+### `firebase deploy` fails with "Assertion failed: resolving hosting target of a site with no site name…"
+This message is misleading – the real cause is an **expired Firebase login**
+(check `firebase-debug.log`: you'll see `401 UNAUTHENTICATED` / token refresh `400`).
+This happens when you haven't deployed for a few months. Fix:
+
+```sh
+firebase login --reauth     # sign in with the Google account that owns the project
+firebase projects:list      # portfolio-mahadevan-b should be listed
+npm run build
+firebase deploy
+```

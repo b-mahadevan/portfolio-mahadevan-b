@@ -4,3 +4,4 @@ dist
 public/assets
 .firebase
 .copilot-assistant/
+firebase-debug.log
