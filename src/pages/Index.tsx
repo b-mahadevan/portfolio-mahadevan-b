@@ -999,10 +999,6 @@ const Index = () => {
                   <span>mahadevanb2002@gmail.com</span>
                 </div>
                 <div className="contact-item">
-                  <span className="contact-icon">📱</span>
-                  <span>+91 7339658543</span>
-                </div>
-                <div className="contact-item">
                   <span className="contact-icon">📍</span>
                   <span>Virudhunagar, Tamil Nadu</span>
                 </div>
